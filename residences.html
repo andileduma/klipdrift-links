@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Residences &amp; House Plans · Klipdrift Links &amp; Country Club</title>
+  <meta name="description" content="Honest sandstone, warm coastal cedar, and spatial proportion shaped around permanent fairway privacy.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="site-header over-hero">
+    <div class="container site-header__inner">
+      <a class="site-brand" href="./index.html" aria-label="Klipdrift Links and Country Club Home">
+        Klipdrift Links <span>Country Club</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary Navigation">
+        <a class="site-nav__link" href="./index.html">The Estate</a>
+        <a class="site-nav__link" href="./golf-living.html">Golf Living</a>
+        <a class="site-nav__link" href="./family-and-nature.html">Family &amp; Nature</a>
+        <a class="site-nav__link" href="./residences.html" aria-current="page">Residences</a>
+        <a class="site-nav__link site-nav__link--cta" href="./index.html#enquire">Enquire</a>
+      </nav>
+      <button class="menu-toggle" type="button" data-drawer-open aria-expanded="false" aria-controls="mobile-drawer" aria-label="Open Navigation Menu">Menu</button>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" id="mobile-drawer" hidden>
+    <div class="mobile-drawer__top">
+      <a class="site-brand" href="./index.html">Klipdrift Links</a>
+      <button class="menu-toggle" type="button" data-drawer-close aria-label="Close Navigation Menu">Close</button>
+    </div>
+    <nav class="mobile-drawer__nav" aria-label="Mobile Navigation">
+      <a class="mobile-drawer__link" href="./index.html">The Estate</a>
+      <a class="mobile-drawer__link" href="./golf-living.html">Golf Living</a>
+      <a class="mobile-drawer__link" href="./family-and-nature.html">Family &amp; Nature</a>
+      <a class="mobile-drawer__link" href="./residences.html" aria-current="page">Residences</a>
+      <a class="mobile-drawer__link" href="./index.html#enquire">Enquire</a>
+    </nav>
+    <div class="mobile-drawer__foot">Klipdrift Coastal Escarpment · KwaZulu Natal</div>
+  </div>
+
+  <main>
+    <section class="hero hero--subpage" aria-label="Residences Hero">
+      <div class="hero__curtain" data-gsap="hero-curtain">
+        <img class="hero__img" src="./images/fairway-villa.jpg" alt="Twilight sandstone and coastal cedar residence glowing softly beside green fairways">
+      </div>
+      <div class="hero__scrim" aria-hidden="true"></div>
+      <div class="container hero__content">
+        <div class="hero__text-wrap">
+          <p class="eyebrow eyebrow--on-dark" data-gsap="reveal-text">Residences &amp; Architectural Plans</p>
+          <h1 class="hero-headline" data-gsap="reveal-text">Architecture shaped by <em>fairway light</em> and coastal calm</h1>
+          <p class="hero__subline" data-gsap="reveal-text">Three signature residence collections and serviced fairway stands ranging from R6.4M to R18.5M.</p>
+          <div class="hero__actions" data-gsap="reveal-text">
+            <a class="btn btn--primary" href="#floor-plans">Inspect Architectural Floor Plans</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-band" aria-labelledby="collections-heading">
+      <div class="container">
+        <div class="section-header" data-gsap="reveal-text">
+          <p class="eyebrow">Three Signature Designs</p>
+          <h2 class="section-headline" id="collections-heading">Select a collection to inspect its <em>complete floor plan</em></h2>
+        </div>
+
+        <div class="arch-cards">
+          <button class="arch-card arch-card--clickable arch-card--selected" id="fairway-ridge" type="button" data-select-collection="fairway-ridge" data-gsap="reveal-image">
+            <div class="arch-card__media">
+              <img class="arch-card__img" src="./images/fairway-villa.jpg" alt="The Fairway Ridge Pavilion overlooking coastal fairways at golden hour">
+            </div>
+            <h3 class="arch-card__title">The Fairway Ridge Pavilion</h3>
+            <p class="arch-card__meta">420 m² · 4 En Suite Bedrooms · Dual Level · From R12.4M</p>
+            <p class="arch-card__summary">Expansive fairway facing pavilion with double volume living, sheltered pool veranda, private study, and double garage plus golf cart bay.</p>
+          </button>
+
+          <button class="arch-card arch-card--clickable" id="links-hollow" type="button" data-select-collection="links-hollow" data-gsap="reveal-image">
+            <div class="arch-card__media">
+              <img class="arch-card__img" src="./images/links-hollow-residence.jpg" alt="Links Hollow Family Residence nestled privately behind coastal fescue berms">
+            </div>
+            <h3 class="arch-card__title">Links Hollow Family Residence</h3>
+            <p class="arch-card__meta">340 m² · 4 En Suite Bedrooms · Courtyard Single Level · From R8.9M</p>
+            <p class="arch-card__summary">Calm single level family home wrapping around a wind sheltered courtyard terrace behind landscaped indigenous fescue berms.</p>
+          </button>
+
+          <button class="arch-card arch-card--clickable" id="clubhouse-mews" type="button" data-select-collection="clubhouse-mews" data-gsap="reveal-image">
+            <div class="arch-card__media">
+              <img class="arch-card__img" src="./images/clubhouse-mews-villa.jpg" alt="Clubhouse Mews Villa framed by warm cedar louvers and shaded coastal trees">
+            </div>
+            <h3 class="arch-card__title">Clubhouse Mews Villa</h3>
+            <p class="arch-card__meta">245 m² · 3 En Suite Bedrooms · Lock Up and Go Single Level · From R6.4M</p>
+            <p class="arch-card__summary">Effortless single level golf villa with bright pavilion living, wide parkland veranda, and dedicated cart bay steps from the clubhouse.</p>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-band" aria-labelledby="craft-heading">
+      <div class="container">
+        <div class="section-header" data-gsap="reveal-text">
+          <p class="eyebrow">Construction Craft</p>
+          <h2 class="section-headline" id="craft-heading">Enduring coastal materials chosen to <em>weather gracefully</em></h2>
+        </div>
+
+        <div class="craft-banner-crop" data-gsap="reveal-image">
+          <img src="./images/fairway-villa.jpg" alt="Architectural elevation highlighting honed sandstone walls, warm cedar timber, and expansive glazing">
+        </div>
+
+        <div class="craft-specs-grid" data-gsap="reveal-text">
+          <div class="craft-spec">
+            <p class="craft-spec__cat">Walls</p>
+            <h3 class="craft-spec__title">Honed Coastal Sandstone</h3>
+            <p class="craft-spec__detail">Thick thermal masonry quarried regionally for quiet acoustic calm and enduring natural texture.</p>
+          </div>
+
+          <div class="craft-spec">
+            <p class="craft-spec__cat">Facade</p>
+            <h3 class="craft-spec__title">Brushed Warm Cedar &amp; Dark Aluminium</h3>
+            <p class="craft-spec__detail">Oiled natural timber cladding paired with marine grade architectural frames engineered for coastal air.</p>
+          </div>
+
+          <div class="craft-spec">
+            <p class="craft-spec__cat">Roof</p>
+            <h3 class="craft-spec__title">Insulated Standing Seam Zinc</h3>
+            <p class="craft-spec__detail">Low profile coastal rooflines built for silent rainfall acoustics and concealed solar readiness.</p>
+          </div>
+
+          <div class="craft-spec">
+            <p class="craft-spec__cat">Glazing</p>
+            <h3 class="craft-spec__title">Double Glazed Low E Sliding Doors</h3>
+            <p class="craft-spec__detail">Corner glass panels sliding neatly into wall pockets to open living volumes onto sheltered verandas.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-band section-band--surface" id="floor-plans" aria-labelledby="floorplans-heading">
+      <div class="container">
+        <div class="section-header" data-gsap="reveal-text">
+          <p class="eyebrow">Architectural Floor Plans &amp; Room Schedules</p>
+          <h2 class="section-headline" id="floorplans-heading">Step inside each room before <em>choosing your stand</em></h2>
+        </div>
+
+        <div class="plan-switcher" role="tablist" aria-label="Choose Residence Plan" data-gsap="reveal-text">
+          <button class="plan-tab is-active" type="button" role="tab" aria-selected="true" data-plan-tab="fairway-ridge">Fairway Ridge 420 m²</button>
+          <button class="plan-tab" type="button" role="tab" aria-selected="false" data-plan-tab="links-hollow">Links Hollow 340 m²</button>
+          <button class="plan-tab" type="button" role="tab" aria-selected="false" data-plan-tab="clubhouse-mews">Clubhouse Mews 245 m²</button>
+        </div>
+
+        <div class="floorplan-stage-grid" data-plan-panel="fairway-ridge" role="tabpanel">
+          <div data-gsap="reveal-text">
+            <p class="eyebrow">The Fairway Ridge Pavilion</p>
+            <h3 class="floorplan-area-headline">The area is <em>420 m²</em></h3>
+            <p class="floorplan-config">4 En Suite Bedrooms · Dual Level · From R12.4M</p>
+            <p class="floorplan-note">Positioned for elevated fairway views with seamless separation between entertaining volumes, private suites, and golf cart arrival.</p>
+
+            <ul class="room-schedule">
+              <li><span class="room-schedule__name">Arrival Courtyard</span><span class="room-schedule__sqm">18.5 m²</span></li>
+              <li><span class="room-schedule__name">Open Kitchen &amp; Scullery</span><span class="room-schedule__sqm">46.2 m²</span></li>
+              <li><span class="room-schedule__name">Double Volume Living &amp; Dining</span><span class="room-schedule__sqm">68.0 m²</span></li>
+              <li><span class="room-schedule__name">Covered Fairway Veranda</span><span class="room-schedule__sqm">52.0 m²</span></li>
+              <li><span class="room-schedule__name">Primary Suite &amp; Dressing Room</span><span class="room-schedule__sqm">44.5 m²</span></li>
+              <li><span class="room-schedule__name">Three En Suite Bedrooms</span><span class="room-schedule__sqm">84.0 m²</span></li>
+              <li><span class="room-schedule__name">Private Study &amp; Wine Nook</span><span class="room-schedule__sqm">19.8 m²</span></li>
+              <li><span class="room-schedule__name">Double Garage &amp; Golf Cart Bay</span><span class="room-schedule__sqm">56.0 m²</span></li>
+              <li><span class="room-schedule__name">Utility &amp; Mudroom</span><span class="room-schedule__sqm">31.0 m²</span></li>
+            </ul>
+            <div class="room-schedule__total">
+              <span>Total Floor Area</span>
+              <span>420.0 m²</span>
+            </div>
+          </div>
+
+          <div class="cad-plate" data-gsap="reveal-image">
+            <img class="cad-plate__img" src="./images/floorplan-fairway-ridge.jpg" alt="Two dimensional architectural floor plan of The Fairway Ridge Pavilion showing four en suite bedrooms, double volume living, covered veranda, and golf cart bay">
+            <div class="cad-plate__caption">
+              <span class="mono-meta">The Fairway Ridge Pavilion</span>
+              <span class="mono-meta">420.0 m²</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="floorplan-stage-grid" data-plan-panel="links-hollow" role="tabpanel" hidden>
+          <div>
+            <p class="eyebrow">Links Hollow Family Residence</p>
+            <h3 class="floorplan-area-headline">The area is <em>340 m²</em></h3>
+            <p class="floorplan-config">4 En Suite Bedrooms · Courtyard Single Level · From R8.9M</p>
+            <p class="floorplan-note">Designed around a calm central courtyard where children play safely in view of the kitchen while bedroom wings remain hushed.</p>
+
+            <ul class="room-schedule">
+              <li><span class="room-schedule__name">Sheltered Entry Courtyard</span><span class="room-schedule__sqm">16.0 m²</span></li>
+              <li><span class="room-schedule__name">Open Family Living &amp; Dining</span><span class="room-schedule__sqm">54.0 m²</span></li>
+              <li><span class="room-schedule__name">Country Kitchen &amp; Walk In Pantry</span><span class="room-schedule__sqm">36.5 m²</span></li>
+              <li><span class="room-schedule__name">Covered Courtyard Braai Veranda</span><span class="room-schedule__sqm">42.5 m²</span></li>
+              <li><span class="room-schedule__name">Primary Bedroom Suite &amp; Dressing</span><span class="room-schedule__sqm">38.0 m²</span></li>
+              <li><span class="room-schedule__name">Three Family En Suite Bedrooms</span><span class="room-schedule__sqm">76.5 m²</span></li>
+              <li><span class="room-schedule__name">Family Study &amp; Media Lounge</span><span class="room-schedule__sqm">18.5 m²</span></li>
+              <li><span class="room-schedule__name">Double Garage &amp; Golf Cart Bay</span><span class="room-schedule__sqm">46.0 m²</span></li>
+              <li><span class="room-schedule__name">Scullery, Laundry &amp; Mudroom</span><span class="room-schedule__sqm">12.0 m²</span></li>
+            </ul>
+            <div class="room-schedule__total">
+              <span>Total Floor Area</span>
+              <span>340.0 m²</span>
+            </div>
+          </div>
+
+          <div class="cad-plate">
+            <img class="cad-plate__img" src="./images/floorplan-links-hollow.jpg" alt="Two dimensional architectural floor plan of Links Hollow Family Residence arranged on a single level around a sheltered central courtyard">
+            <div class="cad-plate__caption">
+              <span class="mono-meta">Links Hollow Family Residence</span>
+              <span class="mono-meta">340.0 m²</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="floorplan-stage-grid" data-plan-panel="clubhouse-mews" role="tabpanel" hidden>
+          <div>
+            <p class="eyebrow">Clubhouse Mews Villa</p>
+            <h3 class="floorplan-area-headline">The area is <em>245 m²</em></h3>
+            <p class="floorplan-config">3 En Suite Bedrooms · Lock Up and Go Single Level · From R6.4M</p>
+            <p class="floorplan-note">Generous single level proportion tailored for seasonal owners and active downsizers seeking effortless lock up and go calm.</p>
+
+            <ul class="room-schedule">
+              <li><span class="room-schedule__name">Timber Entry Loggia</span><span class="room-schedule__sqm">11.5 m²</span></li>
+              <li><span class="room-schedule__name">Open Living &amp; Dining Pavilion</span><span class="room-schedule__sqm">44.0 m²</span></li>
+              <li><span class="room-schedule__name">Architectural Kitchen &amp; Scullery</span><span class="room-schedule__sqm">28.5 m²</span></li>
+              <li><span class="room-schedule__name">Covered Parkland Veranda</span><span class="room-schedule__sqm">32.0 m²</span></li>
+              <li><span class="room-schedule__name">Primary Suite &amp; Garden Bath</span><span class="room-schedule__sqm">34.0 m²</span></li>
+              <li><span class="room-schedule__name">Two Guest En Suite Bedrooms</span><span class="room-schedule__sqm">46.0 m²</span></li>
+              <li><span class="room-schedule__name">Quiet Reading &amp; Desk Nook</span><span class="room-schedule__sqm">11.0 m²</span></li>
+              <li><span class="room-schedule__name">Single Garage &amp; Golf Cart Bay</span><span class="room-schedule__sqm">30.0 m²</span></li>
+              <li><span class="room-schedule__name">Laundry &amp; Lockable Store</span><span class="room-schedule__sqm">8.0 m²</span></li>
+            </ul>
+            <div class="room-schedule__total">
+              <span>Total Floor Area</span>
+              <span>245.0 m²</span>
+            </div>
+          </div>
+
+          <div class="cad-plate">
+            <img class="cad-plate__img" src="./images/floorplan-clubhouse-mews.jpg" alt="Two dimensional architectural floor plan of Clubhouse Mews Villa featuring three en suite bedrooms, open pavilion living, wide veranda, and cart bay">
+            <div class="cad-plate__caption">
+              <span class="mono-meta">Clubhouse Mews Villa</span>
+              <span class="mono-meta">245.0 m²</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-band" aria-labelledby="materials-heading">
+      <div class="container">
+        <div class="section-header" data-gsap="reveal-text">
+          <p class="eyebrow">Material Palette &amp; Interior Light</p>
+          <h2 class="section-headline" id="materials-heading">Tactile natural surfaces bathed in <em>coastal light</em></h2>
+        </div>
+
+        <div class="swatches-row" data-gsap="reveal-text">
+          <div class="swatch-item">
+            <div class="swatch-circle swatch-circle--sandstone" aria-hidden="true"></div>
+            <div>
+              <h3 class="swatch-item__name">Honed Sandstone</h3>
+              <p class="swatch-item__note">Warm regional stone anchoring entry walls, hearths, and shaded fairway columns.</p>
+            </div>
+          </div>
+
+          <div class="swatch-item">
+            <div class="swatch-circle swatch-circle--cedar" aria-hidden="true"></div>
+            <div>
+              <h3 class="swatch-item__name">Warm Coastal Cedar</h3>
+              <p class="swatch-item__note">Oiled natural timber softening ceiling soffits, sliding shutters, and custom bedroom joinery.</p>
+            </div>
+          </div>
+
+          <div class="swatch-item">
+            <div class="swatch-circle swatch-circle--limewash" aria-hidden="true"></div>
+            <div>
+              <h3 class="swatch-item__name">Architectural Limewash</h3>
+              <p class="swatch-item__note">Breathable mineral plaster diffusing coastal morning light softly across calm interior walls.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="interiors-grid">
+          <figure class="interior-figure" data-gsap="reveal-image">
+            <div class="interior-figure__media">
+              <img class="interior-figure__img" src="./images/interior-fairway-living.jpg" alt="Sunlit double volume living room in honed sandstone and cedar opening onto green fairways">
+            </div>
+            <figcaption>
+              <h3 class="interior-figure__title">Double Volume Fairway Living</h3>
+              <p class="interior-figure__caption">Sunlit sandstone and timber living space sliding wide onto a sheltered fairway veranda.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="interior-figure" data-gsap="reveal-image">
+            <div class="interior-figure__media">
+              <img class="interior-figure__img" src="./images/interior-kitchen-veranda.jpg" alt="Architectural open kitchen with stone island leading to a shaded coastal veranda">
+            </div>
+            <figcaption>
+              <h3 class="interior-figure__title">Open Kitchen &amp; Braai Terrace</h3>
+              <p class="interior-figure__caption">Warm stone island flowing straight onto a covered coastal terrace for effortless family hosting.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="interior-figure" data-gsap="reveal-image">
+            <div class="interior-figure__media">
+              <img class="interior-figure__img" src="./images/interior-primary-suite.jpg" alt="Serene primary bedroom suite with linen drapery and tranquil greenbelt forest views">
+            </div>
+            <figcaption>
+              <h3 class="interior-figure__title">Calm Greenbelt Primary Suite</h3>
+              <p class="interior-figure__caption">Restful warm linen and brushed cedar sanctuary looking quietly across private coastal trees.</p>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-band" aria-labelledby="stands-heading">
+      <div class="container">
+        <div class="voices-strip" style="padding-top: 0; border-top: none;" data-gsap="reveal-text">
+          <div>
+            <p class="eyebrow">Vacant Fairway &amp; Estuary Stands</p>
+            <h2 class="section-headline" id="stands-heading">Generous serviced stands ready for your <em>tailored residence</em></h2>
+            <p class="body-copy" style="margin-top: 1.35rem;">Private stands range from 1,100 m² to 2,400 m² between R3.8M and R7.2M, complete with engineered privacy berms, fibre, and solar ready infrastructure.</p>
+          </div>
+
+          <div style="padding-top: 1rem;">
+            <blockquote class="voice-quote">Walking the berm height and studying every room dimension ahead of time gave us total peace of mind about morning light on the veranda.</blockquote>
+            <p class="voice-author">Rohan &amp; Tessa Pillay</p>
+            <p class="voice-role">Fairway Ridge Owners</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-band" aria-labelledby="acquisition-heading">
+      <div class="container">
+        <div class="section-header" data-gsap="reveal-text">
+          <p class="eyebrow">From First Walk to Handover</p>
+          <h2 class="section-headline" id="acquisition-heading">Three calm steps to owning at <em>Klipdrift Links</em></h2>
+        </div>
+
+        <div class="acquisition-split">
+          <ol class="open-steps" data-gsap="reveal-text">
+            <li class="open-step">
+              <span class="open-step__index">01</span>
+              <div>
+                <h3 class="open-step__title">Private Site &amp; Berm Walk</h3>
+                <p class="open-step__detail">Walk preferred fairway or courtyard stands with our advisor to feel afternoon light, breeze shelter, and sightlines firsthand.</p>
+              </div>
+            </li>
+
+            <li class="open-step">
+              <span class="open-step__index">02</span>
+              <div>
+                <h3 class="open-step__title">Floor Plan &amp; Material Consultation</h3>
+                <p class="open-step__detail">Review printed house plans, adjust interior room flow, and compare sandstone, cedar, and limewash samples over clubhouse coffee.</p>
+              </div>
+            </li>
+
+            <li class="open-step">
+              <span class="open-step__index">03</span>
+              <div>
+                <h3 class="open-step__title">Accredited Build &amp; Handover</h3>
+                <p class="open-step__detail">Build with pre approved estate architects and contractors under fixed milestones, transparent levies, and clear handover standards.</p>
+              </div>
+            </li>
+          </ol>
+
+          <div class="acquisition-gallery" data-gsap="reveal-image">
+            <img src="./images/interior-fairway-living.jpg" alt="Finished Klipdrift Links veranda living space overlooking mature coastal trees">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-band" aria-labelledby="residences-cta-heading">
+      <div class="container">
+        <div class="tailored-cta-band" data-gsap="reveal-text">
+          <p class="eyebrow">Private Architectural Walkthrough</p>
+          <h2 class="section-headline" id="residences-cta-heading">Walk the stands with <em>printed house plans</em> in hand</h2>
+          <p class="body-copy">Choose a private villa viewing or a dedicated stand and architectural consultation with our on site desk.</p>
+          <div class="tailored-cta-band__actions">
+            <a class="btn btn--primary" href="./index.html?journey=fairway-home#enquire">Book a Private Villa Viewing</a>
+            <a class="btn btn--outline-light" href="./index.html?journey=vacant-stand#enquire">Walk Vacant Stands &amp; House Plans</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__grid">
+        <div>
+          <p class="site-footer__tagline">Championship parkland and coastal sanctuary living in KwaZulu Natal.</p>
+          <p class="site-footer__location">Klipdrift Coastal Escarpment · KwaZulu Natal · Daily 07:30 to 17:30</p>
+        </div>
+
+        <div>
+          <p class="site-footer__heading">Explore the Estate</p>
+          <ul class="site-footer__links">
+            <li><a href="./index.html">The Estate</a></li>
+            <li><a href="./golf-living.html">Golf Living</a></li>
+            <li><a href="./family-and-nature.html">Family &amp; Nature</a></li>
+            <li><a href="./residences.html">Residences</a></li>
+            <li><a href="./index.html#enquire">Enquire</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <p class="site-footer__heading">Club &amp; Estate Office</p>
+          <a class="site-footer__utility" href="./club-and-hoa.html">Visitor Tee Times, Events &amp; HOA Desk</a>
+        </div>
+      </div>
+
+      <div class="site-footer__meta">
+        <span>© 2026 Klipdrift Links &amp; Country Club</span>
+        <span>420 Hectares · Championship Links Parkland &amp; Coastal Estuary Sanctuary</span>
+      </div>
+
+      <p class="site-footer__watermark" aria-hidden="true">KLIPDRIFT</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

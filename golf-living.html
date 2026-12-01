@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Golf Living · Klipdrift Links &amp; Country Club</title>
+  <meta name="description" content="Wake up closer to the game you love, with championship bentgrass fairways steps from your veranda.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="site-header over-hero">
+    <div class="container site-header__inner">
+      <a class="site-brand" href="./index.html" aria-label="Klipdrift Links and Country Club Home">
+        Klipdrift Links <span>Country Club</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary Navigation">
+        <a class="site-nav__link" href="./index.html">The Estate</a>
+        <a class="site-nav__link" href="./golf-living.html" aria-current="page">Golf Living</a>
+        <a class="site-nav__link" href="./family-and-nature.html">Family &amp; Nature</a>
+        <a class="site-nav__link" href="./residences.html">Residences</a>
+        <a class="site-nav__link site-nav__link--cta" href="./index.html#enquire">Enquire</a>
+      </nav>
+      <button class="menu-toggle" type="button" data-drawer-open aria-expanded="false" aria-controls="mobile-drawer" aria-label="Open Navigation Menu">Menu</button>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" id="mobile-drawer" hidden>
+    <div class="mobile-drawer__top">
+      <a class="site-brand" href="./index.html">Klipdrift Links</a>
+      <button class="menu-toggle" type="button" data-drawer-close aria-label="Close Navigation Menu">Close</button>
+    </div>
+    <nav class="mobile-drawer__nav" aria-label="Mobile Navigation">
+      <a class="mobile-drawer__link" href="./index.html">The Estate</a>
+      <a class="mobile-drawer__link" href="./golf-living.html" aria-current="page">Golf Living</a>
+      <a class="mobile-drawer__link" href="./family-and-nature.html">Family &amp; Nature</a>
+      <a class="mobile-drawer__link" href="./residences.html">Residences</a>
+      <a class="mobile-drawer__link" href="./index.html#enquire">Enquire</a>
+    </nav>
+    <div class="mobile-drawer__foot">Klipdrift Coastal Escarpment · KwaZulu Natal</div>
+  </div>
+
+  <main>
+    <section class="hero hero--subpage" aria-label="Golf Living Hero">
+      <div class="hero__curtain" data-gsap="hero-curtain">
+        <img class="hero__img" src="./images/hero-fairway.jpg" alt="Golden morning sun illuminating dewy bentgrass fairways across Klipdrift Links">
+      </div>
+      <div class="hero__scrim" aria-hidden="true"></div>
+      <div class="container hero__content">
+        <div class="hero__text-wrap">
+          <p class="eyebrow eyebrow--on-dark" data-gsap="reveal-text">Golf Living</p>
+          <h1 class="hero-headline" data-gsap="reveal-text">First light on <em>bentgrass greens</em>, steps from your veranda</h1>
+          <p class="hero__subline" data-gsap="reveal-text">Eighteen championship links parkland holes woven quietly through tidal estuary wetlands and indigenous coastal fescue.</p>
+          <div class="hero__actions" data-gsap="reveal-text">
+            <a class="btn btn--primary" href="#course-scorecard">Explore the Course</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-band" id="course-scorecard" aria-labelledby="philosophy-heading">
+      <div class="container">
+        <div class="manifesto-grid" data-gsap="reveal-text">
+          <div>
+            <p class="eyebrow">Course Philosophy</p>
+            <h2 class="section-headline" id="philosophy-heading">Playable coastal strategy framed by <em>untouched estuary birdlife</em></h2>
+          </div>
+          <p class="body-copy">Designed for walking golfers and unhurried afternoon nines, Klipdrift rewards thoughtful shot placement across firm coastal fairways and true bentgrass greens.</p>
+        </div>
+
+        <div class="stat-row" data-gsap="reveal-text">
+          <div class="stat-item">
+            <span class="stat-item__value">Par 72</span>
+            <span class="stat-item__label">Championship Layout</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-item__value">6,840 m</span>
+            <span class="stat-item__label">Back Tee Yardage</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-item__value">18</span>
+            <span class="stat-item__label">Bentgrass Greens</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-item__value">06:15</span>
+            <span class="stat-item__label">First Light Tee</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-band" aria-labelledby="signature-holes-heading">
+      <div class="container">
+        <div class="section-header" data-gsap="reveal-text">
+          <p class="eyebrow">Signature Holes</p>
+          <h2 class="section-headline" id="signature-holes-heading">Three memorable tests along the <em>estuary and ridge</em></h2>
+        </div>
+
+        <div data-hotspot-group>
+          <div class="hotspot-stage" data-gsap="reveal-image">
+            <img class="hotspot-stage__img" src="./images/estuary-aerial-corridor.jpg" alt="Aerial view of signature links holes curving alongside tidal estuary waters and coastal forest">
+            <div class="hotspot-stage__scrim" aria-hidden="true"></div>
+
+            <div class="hotspot-pins" role="group" aria-label="Signature Course Holes">
+              <button class="hotspot-pin is-active" type="button" style="top: 34%; left: 28%;"
+                data-hotspot-id="hole-04"
+                data-meta="Par 4 · 392 m · Stroke 3"
+                data-title="Hole 04 · Tidal Estuary Carry"
+                data-note="A sweeping dogleg skirting reed lined water where coastal breeze rewards a bold tee shot toward a raised sandstone bunker."
+                data-image="./images/wetland-trails.jpg"
+                data-alt="Tidal estuary reeds and water bordering the fourth fairway"
+                aria-pressed="true">
+                <span class="hotspot-pin__dot" aria-hidden="true"></span>
+                <span>Hole 04</span>
+              </button>
+
+              <button class="hotspot-pin" type="button" style="top: 26%; left: 62%;"
+                data-hotspot-id="hole-12"
+                data-meta="Par 3 · 178 m · Stroke 9"
+                data-title="Hole 12 · Escarpment Ridge"
+                data-note="Elevated coastal tee box looking down across indigenous fescue hollows toward a deep double tiered green framed by milkwoods."
+                data-image="./images/hero-fairway.jpg"
+                data-alt="Elevated parkland view toward the twelfth green framed by indigenous coastal trees"
+                aria-pressed="false">
+                <span class="hotspot-pin__dot" aria-hidden="true"></span>
+                <span>Hole 12</span>
+              </button>
+
+              <button class="hotspot-pin" type="button" style="top: 56%; left: 74%;"
+                data-hotspot-id="hole-18"
+                data-meta="Par 5 · 515 m · Stroke 5"
+                data-title="Hole 18 · Sandstone Clubhouse Approach"
+                data-note="A generous finishing fairway rising gently beside tidal ponds to the warm timber veranda where friends gather at dusk."
+                data-image="./images/clubhouse-terrace.jpg"
+                data-alt="Eighteenth green nestled directly below the sandstone clubhouse veranda"
+                aria-pressed="false">
+                <span class="hotspot-pin__dot" aria-hidden="true"></span>
+                <span>Hole 18</span>
+              </button>
+            </div>
+
+            <div class="hotspot-card" data-hotspot-card aria-live="polite">
+              <img class="hotspot-card__thumb" data-hotspot-thumb src="./images/wetland-trails.jpg" alt="Tidal estuary reeds and water bordering the fourth fairway">
+              <div>
+                <p class="hotspot-card__meta" data-hotspot-meta>Par 4 · 392 m · Stroke 3</p>
+                <h3 class="hotspot-card__title" data-hotspot-title>Hole 04 · Tidal Estuary Carry</h3>
+                <p class="hotspot-card__note" data-hotspot-note>A sweeping dogleg skirting reed lined water where coastal breeze rewards a bold tee shot toward a raised sandstone bunker.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="hotspot-mobile-tabs" aria-label="Select Signature Hole">
+            <button class="hotspot-mobile-tab is-active" type="button"
+              data-hotspot-id="hole-04"
+              data-meta="Par 4 · 392 m · Stroke 3"
+              data-title="Hole 04 · Tidal Estuary Carry"
+              data-note="A sweeping dogleg skirting reed lined water where coastal breeze rewards a bold tee shot toward a raised sandstone bunker."
+              data-image="./images/wetland-trails.jpg"
+              data-alt="Tidal estuary reeds and water bordering the fourth fairway"
+              aria-pressed="true">Hole 04 · Tidal Estuary Carry</button>
+            <button class="hotspot-mobile-tab" type="button"
+              data-hotspot-id="hole-12"
+              data-meta="Par 3 · 178 m · Stroke 9"
+              data-title="Hole 12 · Escarpment Ridge"
+              data-note="Elevated coastal tee box looking down across indigenous fescue hollows toward a deep double tiered green framed by milkwoods."
+              data-image="./images/hero-fairway.jpg"
+              data-alt="Elevated parkland view toward the twelfth green framed by indigenous coastal trees"
+              aria-pressed="false">Hole 12 · Escarpment Ridge</button>
+            <button class="hotspot-mobile-tab" type="button"
+              data-hotspot-id="hole-18"
+              data-meta="Par 5 · 515 m · Stroke 5"
+              data-title="Hole 18 · Sandstone Clubhouse Approach"
+              data-note="A generous finishing fairway rising gently beside tidal ponds to the warm timber veranda where friends gather at dusk."
+              data-image="./images/clubhouse-terrace.jpg"
+              data-alt="Eighteenth green nestled directly below the sandstone clubhouse veranda"
+              aria-pressed="false">Hole 18 · Sandstone Clubhouse Approach</button>
+          </div>
+        </div>
+
+        <div class="dark-split-banner" data-gsap="reveal-image">
+          <img class="dark-split-banner__img" src="./images/clubhouse-terrace.jpg" alt="Sandstone and cedar clubhouse terrace overlooking the finishing fairway at sunset">
+          <div class="dark-split-banner__scrim" aria-hidden="true"></div>
+          <div class="dark-split-banner__content" data-gsap="reveal-text">
+            <p class="eyebrow eyebrow--on-dark">Practice &amp; Club Infrastructure</p>
+            <h3 class="editorial-subhead">Practice academy, artisan halfway house, and <em>private cart lanes</em></h3>
+            <p class="body-copy body-copy--on-dark" style="margin-top: 1.15rem;">Warm up on grass range tees before sunrise, pause for warm farm bread at the turn, and glide home along landscaped residential cart paths.</p>
+            <ul class="banner-highlights">
+              <li>Full Grass Driving Range &amp; Short Game Sanctuary</li>
+              <li>Artisan Halfway House &amp; Shaded Veranda Table</li>
+              <li>Dedicated Garage to First Tee Cart Network</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-band" aria-labelledby="rituals-heading">
+      <div class="container">
+        <div class="section-header" data-gsap="reveal-text">
+          <p class="eyebrow">Member Life</p>
+          <h2 class="section-headline" id="rituals-heading">Three quiet traditions that turn neighbours into <em>regular playing partners</em></h2>
+        </div>
+
+        <div class="arch-cards">
+          <article class="arch-card" data-gsap="reveal-image">
+            <div class="arch-card__media">
+              <img class="arch-card__img" src="./images/resident-golf-dawn.jpg" alt="Morning golfer walking calmly along an early sunlit fairway">
+            </div>
+            <h3 class="arch-card__title">Morning Member Groups</h3>
+            <p class="arch-card__summary">Friendly weekday fourballs and brisk sunrise nines welcoming every handicap level without stiff clubhouse cliques.</p>
+          </article>
+
+          <article class="arch-card" data-gsap="reveal-image">
+            <div class="arch-card__media">
+              <img class="arch-card__img" src="./images/hero-fairway.jpg" alt="Lush green practice fairways ready for afternoon junior golf clinics">
+            </div>
+            <h3 class="arch-card__title">Junior Academy</h3>
+            <p class="arch-card__summary">After school coaching, short game clinics, and weekend family par three loops built to nurture young golfers naturally.</p>
+          </article>
+
+          <article class="arch-card" data-gsap="reveal-image">
+            <div class="arch-card__media">
+              <img class="arch-card__img" src="./images/clubhouse-terrace.jpg" alt="Klipdrift Links clubhouse terrace welcoming homeowners and visiting guests">
+            </div>
+            <h3 class="arch-card__title">Reciprocal Club Privileges</h3>
+            <p class="arch-card__summary">Preferred visiting tee access across select South African championship estates whenever you travel for work or coastal breaks.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-band" aria-labelledby="golf-faq-heading">
+      <div class="container">
+        <div class="faq-wrap">
+          <div class="section-header section-header--center" data-gsap="reveal-text">
+            <p class="eyebrow">Practical Details</p>
+            <h2 class="section-headline" id="golf-faq-heading">Clear answers for <em>playing homeowners</em></h2>
+          </div>
+
+          <div class="faq-list" data-accordion data-gsap="reveal-text">
+            <div class="faq-item is-open">
+              <button class="faq-trigger" type="button" aria-expanded="true">
+                <span class="faq-index">01</span>
+                <span class="faq-question">How do member tee sheet priority and guest rounds work?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-panel">
+                <div class="faq-panel__inner">
+                  <p class="faq-answer">Homeowner golf members enjoy protected morning booking windows seven days ahead and may host accompanied family or business guests at preferential member guest rates throughout the week.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-trigger" type="button" aria-expanded="false">
+                <span class="faq-index">02</span>
+                <span class="faq-question">Can we drive a private golf cart directly from home?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-panel">
+                <div class="faq-panel__inner">
+                  <p class="faq-answer">Yes. Every fairway residence includes a dedicated cart bay connected directly to landscaped residential lanes leading safely to the first tee, practice range, and clubhouse veranda.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-trigger" type="button" aria-expanded="false">
+                <span class="faq-index">03</span>
+                <span class="faq-question">Does the course suit social golfers as well as low handicappers?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-panel">
+                <div class="faq-panel__inner">
+                  <p class="faq-answer">Yes. Five thoughtfully placed tee boxes on every hole keep the layout fair and enjoyable for newer players, relaxed nine hole groups, and competitive low handicappers alike.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-band" aria-labelledby="golf-voice-heading">
+      <div class="container">
+        <div class="manifesto-grid" data-gsap="reveal-text">
+          <div>
+            <p class="eyebrow">Homeowner Voice</p>
+            <blockquote class="voice-quote" id="golf-voice-heading">Having a ten minute walk to the practice green and riding home by cart before my morning calls makes golf effortless again.</blockquote>
+          </div>
+          <div>
+            <p class="voice-author">Pieter &amp; Michelle Louw</p>
+            <p class="voice-role">Fairway Ridge Homeowners</p>
+          </div>
+        </div>
+
+        <div class="relevant-homes-grid">
+          <a class="relevant-home" href="./residences.html#fairway-ridge" data-gsap="reveal-image">
+            <div class="relevant-home__media">
+              <img class="relevant-home__img" src="./images/fairway-villa.jpg" alt="The Fairway Ridge Pavilion overlooking the championship course">
+            </div>
+            <h3 class="arch-card__title">The Fairway Ridge Pavilion</h3>
+            <p class="arch-card__meta">420 m² · 4 Suites · From R12.4M</p>
+          </a>
+
+          <a class="relevant-home" href="./residences.html#clubhouse-mews" data-gsap="reveal-image">
+            <div class="relevant-home__media">
+              <img class="relevant-home__img" src="./images/clubhouse-mews-villa.jpg" alt="Clubhouse Mews Villa steps from the clubhouse and practice green">
+            </div>
+            <h3 class="arch-card__title">Clubhouse Mews Villa</h3>
+            <p class="arch-card__meta">245 m² · 3 Suites · From R6.4M</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-band" aria-labelledby="golf-cta-heading">
+      <div class="container">
+        <div class="tailored-cta-band" data-gsap="reveal-text">
+          <p class="eyebrow">Personal Course Introduction</p>
+          <h2 class="section-headline" id="golf-cta-heading">Walk the fairways with our <em>Director of Golf</em></h2>
+          <p class="body-copy">Book a private golf cart tour or an accompanied nine holes paired with fairway residence viewings.</p>
+          <div class="tailored-cta-band__actions">
+            <a class="btn btn--primary" href="./index.html?journey=golf-living#enquire">Plan a Private Golf Visit</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__grid">
+        <div>
+          <p class="site-footer__tagline">Championship parkland and coastal sanctuary living in KwaZulu Natal.</p>
+          <p class="site-footer__location">Klipdrift Coastal Escarpment · KwaZulu Natal · Daily 07:30 to 17:30</p>
+        </div>
+
+        <div>
+          <p class="site-footer__heading">Explore the Estate</p>
+          <ul class="site-footer__links">
+            <li><a href="./index.html">The Estate</a></li>
+            <li><a href="./golf-living.html">Golf Living</a></li>
+            <li><a href="./family-and-nature.html">Family &amp; Nature</a></li>
+            <li><a href="./residences.html">Residences</a></li>
+            <li><a href="./index.html#enquire">Enquire</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <p class="site-footer__heading">Club &amp; Estate Office</p>
+          <a class="site-footer__utility" href="./club-and-hoa.html">Visitor Tee Times, Events &amp; HOA Desk</a>
+        </div>
+      </div>
+
+      <div class="site-footer__meta">
+        <span>© 2026 Klipdrift Links &amp; Country Club</span>
+        <span>420 Hectares · Championship Links Parkland &amp; Coastal Estuary Sanctuary</span>
+      </div>
+
+      <p class="site-footer__watermark" aria-hidden="true">KLIPDRIFT</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
